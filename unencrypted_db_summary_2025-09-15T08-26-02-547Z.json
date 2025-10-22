@@ -1,0 +1,23 @@
+{
+  "testName": "UNENCRYPTED DATABASE TEST - 100K CUSTOMERS",
+  "timestamp": "2025-09-15T08:26:02.920Z",
+  "totalRequests": 100000,
+  "successful": 100000,
+  "failed": 0,
+  "successRate": "100.00%",
+  "throughput": 480.45,
+  "averageResponseTime": 13.25,
+  "totalTime": 208139,
+  "config": {
+    "baseUrl": "http://192.168.50.84:3000",
+    "endpoint": "/api/customers",
+    "totalCustomers": 100000,
+    "batchSize": 100,
+    "batchDelay": 50,
+    "concurrentRequests": 10,
+    "maxRetries": 3,
+    "progressInterval": 100,
+    "connectionTimeout": 30000,
+    "logDetailedErrors": false
+  }
+}

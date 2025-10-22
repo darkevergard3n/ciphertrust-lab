@@ -1,0 +1,76 @@
+{
+  "testName": "UNENCRYPTED FILE UPLOAD TEST",
+  "timestamp": "2025-10-02T10:04:43.598Z",
+  "totalTime": 336,
+  "totalUploads": 5,
+  "successful": 5,
+  "failed": 0,
+  "successRate": "100.00%",
+  "uploadRate": 14.88095238095238,
+  "dataThroughput": 29.76190476190476,
+  "avgResponseTime": 84.2,
+  "totalDataMB": 10,
+  "config": {
+    "totalUploads": 5,
+    "fileSizeMB": 2,
+    "batchSize": 10,
+    "batchDelay": 200,
+    "concurrentUploads": 3,
+    "customerId": 1,
+    "testFilesDir": "./test_files",
+    "cleanupAfterTest": true,
+    "verbose": true
+  },
+  "detailedResults": [
+    {
+      "success": true,
+      "responseTime": 106,
+      "connectionTime": 106,
+      "firstByteTime": 106,
+      "statusCode": 200,
+      "documentId": 9,
+      "fileSize": 2097152,
+      "uploadIndex": 1
+    },
+    {
+      "success": true,
+      "responseTime": 102,
+      "connectionTime": 101,
+      "firstByteTime": 101,
+      "statusCode": 200,
+      "documentId": 7,
+      "fileSize": 2097152,
+      "uploadIndex": 2
+    },
+    {
+      "success": true,
+      "responseTime": 102,
+      "connectionTime": 102,
+      "firstByteTime": 102,
+      "statusCode": 200,
+      "documentId": 8,
+      "fileSize": 2097152,
+      "uploadIndex": 3
+    },
+    {
+      "success": true,
+      "responseTime": 56,
+      "connectionTime": 55,
+      "firstByteTime": 55,
+      "statusCode": 200,
+      "documentId": 10,
+      "fileSize": 2097152,
+      "uploadIndex": 4
+    },
+    {
+      "success": true,
+      "responseTime": 55,
+      "connectionTime": 54,
+      "firstByteTime": 55,
+      "statusCode": 200,
+      "documentId": 11,
+      "fileSize": 2097152,
+      "uploadIndex": 5
+    }
+  ]
+}

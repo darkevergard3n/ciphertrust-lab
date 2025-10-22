@@ -1,0 +1,8 @@
+node_modules/
+uploads/
+.env
+uploadsunencrypt/
+uploadsunencrypt2/
+.DS_Store
+nohup.out
+output.log

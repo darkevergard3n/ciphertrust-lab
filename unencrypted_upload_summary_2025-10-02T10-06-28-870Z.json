@@ -1,0 +1,13 @@
+{
+  "testName": "UNENCRYPTED FILE UPLOAD TEST",
+  "timestamp": "2025-10-02T10:06:28.872Z",
+  "totalUploads": 1000,
+  "successful": 1000,
+  "failed": 0,
+  "successRate": "100.00%",
+  "uploadRate": "14.82",
+  "dataThroughput": "29.63 MB/s",
+  "avgResponseTime": "44.49ms",
+  "totalTime": "67496ms",
+  "totalDataMB": "2000.00"
+}

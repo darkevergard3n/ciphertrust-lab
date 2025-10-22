@@ -1,0 +1,23 @@
+{
+  "testName": "ENCRYPTED DATABASE TEST - 100K CUSTOMERS",
+  "timestamp": "2025-09-17T03:00:58.435Z",
+  "totalRequests": 100000,
+  "successful": 100000,
+  "failed": 0,
+  "successRate": "100.00%",
+  "throughput": 475.96,
+  "averageResponseTime": 13.38,
+  "totalTime": 210102,
+  "config": {
+    "baseUrl": "http://192.168.50.84:3000",
+    "endpoint": "/api/customers",
+    "totalCustomers": 100000,
+    "batchSize": 100,
+    "batchDelay": 50,
+    "concurrentRequests": 10,
+    "maxRetries": 3,
+    "progressInterval": 100,
+    "connectionTimeout": 30000,
+    "logDetailedErrors": false
+  }
+}
